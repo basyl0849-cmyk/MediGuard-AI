@@ -1,0 +1,20 @@
+{
+  "brandTitle": "MediGuard AI",
+  "brandSubtitle": "مركز القيادة السريرية",
+  "searchPlaceholder": "ابحث عن المرضى أو الأدوية أو التقارير",
+  "userName": "الدكتورة سارة",
+  "userRole": "قائدة سريرية",
+  "footerText": "MediGuard AI • أنظمة سريرية ذكية • آمنة من البداية",
+  "footerLink": "فتح إعدادات النظام",
+  "sidebarHint": "تعاون آمن",
+  "sidebarStatus": "98.2% وقت تشغيل",
+  "loginTitle": "الذكاء السريري، من جديد",
+  "loginSubtitle": "سير عمل آمن لشبكات المستشفيات والرعاية الحديثة.",
+  "loginButton": "تسجيل دخول آمن",
+  "dashboardTitle": "نظرة عامة على ذكاء المرضى",
+  "dashboardSubtitle": "عرض دائم لأداء الرعاية وسلامة الأدوية والصحة التشغيلية.",
+  "patientsTitle": "إدارة المرضى",
+  "patientsSubtitle": "تنسيق الإدخال والمتابعة وجاهزية الخروج من خلال سطح قيادة واحد.",
+  "reportsTitle": "الرؤى التشغيلية",
+  "reportsSubtitle": "التقاط النتائج مع تقارير أنيقة تدعم التخطيط والاستعداد للمراجعة."
+}

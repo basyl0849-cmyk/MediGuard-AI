@@ -1,0 +1,20 @@
+{
+  "brandTitle": "MediGuard AI",
+  "brandSubtitle": "Clinical command center",
+  "searchPlaceholder": "Search patients, drugs, reports",
+  "userName": "Dr. Sara",
+  "userRole": "Clinical Lead",
+  "footerText": "MediGuard AI • Smart clinical systems • Secure by design",
+  "footerLink": "Open system settings",
+  "sidebarHint": "Secure collaboration",
+  "sidebarStatus": "98.2% uptime",
+  "loginTitle": "Clinical intelligence, reimagined",
+  "loginSubtitle": "Secure workflows for modern hospitals and care networks.",
+  "loginButton": "Secure sign in",
+  "dashboardTitle": "Patient intelligence overview",
+  "dashboardSubtitle": "An always-on view of care performance, medication safety, and operational health.",
+  "patientsTitle": "Patient management",
+  "patientsSubtitle": "Coordinate admissions, follow-ups, and discharge readiness with one command surface.",
+  "reportsTitle": "Operational insights",
+  "reportsSubtitle": "Capture outcomes with elegant reports that support planning and audit readiness."
+}
